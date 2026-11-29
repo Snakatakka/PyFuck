@@ -1,12 +1,9 @@
 import parser
 import executor
-from parser import *
+from parser import compile
 from executor import *
 
-valid_chars = ["+", "-", "[", "]", ",", ".", "<", ">"]
-
-def main():
-    print(text)
-    print(strip_characters(text, valid_chars))
+def main(file_name):
+    print(compile(file_name))
         
-main()
+main("brainfuck.txt")
