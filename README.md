@@ -1,0 +1,19 @@
+# PyFuck
+
+PyFuck is, obviously, a Brainfuck interpreter written in Python.
+
+![PyFuck Screenshot](https://cdn.hackclub.com/01a22a07-5500-773d-a9d0-0978d5bca2e1/pyfuckscreenshot.png)
+
+## Installation
+
+To use PyFuck, install `pip` and then run the command `pip install PyFuck` in your terminal.
+
+## Usage
+
+To use PyFuck, navigate to the directory containing your Brainfuck code and then run the command:
+
+` PyFuck --f="YOURFILENAMEGOESHERE" `
+
+## AI Disclosure
+
+I did not use AI for a single part of this project.

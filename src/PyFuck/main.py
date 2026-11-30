@@ -97,7 +97,6 @@ def right_angle():
     cur_pointer += 1
 
 def period():
-    print(memory[cur_pointer])
     print(chr(memory[cur_pointer]))
 
 def comma():
