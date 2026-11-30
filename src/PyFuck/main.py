@@ -26,7 +26,7 @@ def main(f):
                     elif minimized_file[j] == "[":
                         lbs += 1
                     j += 1     
-                i = j
+                i = j + 1
             else:
                 i += 1
                 continue
