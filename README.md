@@ -17,3 +17,7 @@ To use PyFuck, navigate to the directory containing your Brainfuck code and then
 ## AI Disclosure
 
 I did not use AI for a single part of this project.
+
+## Reviewers Note
+
+This might be broken? Since there's no single valid brainfuck interpreter I don't know if it's my interpreters fault that the code just doesn't work sometimes, or if it's just interpreter differences that lead to all the bugs.
